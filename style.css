@@ -1,0 +1,349 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+    
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    width: 100%;
+    height: 100%;
+}
+
+#page0{
+    background-color: #78338F;
+}
+
+#ad{
+    background-color: green;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    width: 100%;
+    margin: 0%;
+    padding: 10px;
+}
+
+#online{
+    text-align: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: green;
+    color: white;
+    padding: 5px;
+    padding-right: 20px;
+    font-size: small;
+}
+
+#checkNow{
+    background-color: white;
+    color: #78338F;
+    font-size: small;
+    border-radius: 33px;
+    justify-content: center;
+    padding: 7px 33px;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#checkNow:hover{
+    background-color: rgb(0, 159, 0);
+}
+
+#header{
+    display: flex;
+    width: 100%;
+    padding-top: 2.5%;
+    padding-left: 6%;
+    box-shadow: black;
+}
+
+.main_logo{
+    padding-right: 40px;
+}
+
+.texts{
+    padding-top: 10px;
+    padding-right: 20px;
+    color: #FFD700;
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: center;
+}
+
+#login{
+    color: #FFD700;
+    background-color: aliceblue;
+    border-color: #FFD700;
+    margin: 10px;
+    border-radius: 15px;
+    padding: 10px 10px;
+    justify-content: center;
+    text-align: center
+}
+
+#register{ 
+    margin-left: 5.5%;
+    margin-right: 5.5%;
+}
+
+#extra{
+    background-color: #78338F;
+    padding: 2%;
+}
+
+#page1{
+    background-color: #78338F;
+    display: flex;
+    width: 100%;
+    height:550px;
+    background-size: 53%;
+    background-image: url("https://cr21coachingclasses.com/wp-content/uploads/2024/09/Coaching-Classes-in-Baddi.webp");
+}
+
+#loginbox{
+    background-color: #fff;
+    background: #fff;
+    justify-content: center;
+    text-align: center;
+    margin-left: 56%;
+    margin-right: 5%;
+    width: 500px;
+    height: 530x;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    border: 1px solid #fff;
+}
+
+.mode{
+    margin-top: 4%;
+    background-color: #fff;
+    display: flex;
+}
+
+#Online{
+    padding: 10px;
+    margin-bottom: 5%;
+    margin-left: 9%;
+    margin-right: 1%;
+    width: 50%;
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid #080707;
+    font-size: 13px;
+}
+
+#Offline{
+    padding: 10px;
+    margin-bottom: 5%;
+    margin-left: 1%;
+    margin-right: 9%;
+    width: 50%;
+    text-align: center;
+    border: none;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid #080707;
+    font-size: 13px;
+}
+
+form{
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+}
+
+input{
+    margin-top: 4%;
+    justify-content: center;
+    padding: 10px;
+    margin-bottom: 5px;
+    margin-left: 9%;
+    margin-right: 9%;
+    width: 85%;
+    border: none;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid #080707;
+    color: black;
+    font-size: 13px;
+}
+
+#State{
+    margin-top: 4%;
+    justify-content: center;
+    padding: 10px;
+    margin-bottom: 5%;
+    margin-left: 9%;
+    margin-right: 9%;
+    width: 85%;
+    border: none;
+    border-radius: 10px;
+    background: #fff;
+    border: 1px solid #080707;
+    font-size: 13px;
+}
+
+#writeup{
+    padding-top: 2%;
+    justify-content: center;
+    margin-left: 10vh;
+    text-align: center;
+}
+
+#lines{
+    justify-content: center;
+    text-align: center;
+}
+
+.class4-10{
+    background-color: rgba(218, 216, 216, 0.8);
+    margin-left: 6%;
+    margin-right: 6%;
+    margin-top: 3%;
+    border-radius: 30px;
+    padding: 10px;
+    margin-bottom: 2%;
+}
+
+#Sigma{
+    display: flex;
+    justify-content: space-between;
+}
+
+#First{
+    justify-content: center;
+    width: 50%;
+    display: flex;
+}
+
+.Quater{
+    margin-top: 40px;
+    margin-left: 20px;
+    margin-right: 0%;
+}
+
+.Quaterhalf{
+    justify-content: center;
+    text-align: center;
+    margin-top: 70px;
+    margin-left: 8%;
+}
+
+#Second{
+    justify-content: center;
+    width: 50%;
+    display: flex;
+}
+
+.Quater1{
+    margin-top: 1%;
+    margin-right: 2%;
+}
+
+.book{
+    padding:10px 10px 15px 15px;
+    text-align: center;
+    justify-content: center;
+    margin-left: 40%;
+    margin-right: 40%;
+    border-radius: 10px;
+    background-color: yellowgreen;
+    margin-top: 1%;
+    margin-bottom: 2%;
+}
+
+#JEE-NEET{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(218, 216, 216, 0.8);
+    border-radius: 30px;
+    margin-left: 6%;
+    margin-right: 6%;
+}
+
+.halved{
+    margin: 40px 100px;
+}
+
+.p{
+    margin: 20px;
+    text-align: center;
+}
+
+.title{
+    color: white;
+    text-align: center;
+    background: linear-gradient(to right, #6366ff,#7f00ff);
+    border-radius: 0px 0px 10px 10px;
+    padding: 10px 5px;
+}
+
+#middle{
+    margin-top: 6%;
+    justify-content: center;
+    text-align: center;
+}
+
+.Explore{
+    margin-bottom: 5%;
+    display: center;
+    justify-content: space-between;
+    text-align: center;
+    padding: 10px 40px;
+    width:50%;
+    border-radius: 10px;
+    background-color: yellowgreen;
+    margin-top: 1%;
+}
+
+#lkg{
+    justify-content: space-between;
+    background-color: rgba(218, 216, 216, 0.8);
+    border-radius: 30px;
+    margin-top: 4%;
+    margin-left: 5.7%;
+    width: 43%;
+}
+
+.ab{
+    color: white;
+    text-align: center;
+    background: linear-gradient(to right, #6366ff,#7f00ff);
+    padding: 10px 5px;
+    border-radius: 0px 0px 10px 10px;
+    margin-left: 35%;
+    margin-right: 35%;
+}
+
+.section{
+    display: flex;
+}
+
+.pic{
+    margin: 20px;
+}
+
+.side{
+    justify-content: center;
+    text-align: center;
+    margin-right: 15px;
+}
+
+.bb{
+    margin-right: 50px;
+    margin-bottom: 5%;
+    text-align: center;
+    padding: 10px 40px;
+    width:50%;
+    border-radius: 10px;
+    margin-top: 1%;
+    background: linear-gradient(to right, rgb(205, 179, 50), rgb(255, 183, 1));
+}
+
+
